@@ -1,7 +1,7 @@
 This plugin creates a file in your rusherhack folder, (`.minecraft/rusherhack/config/chatfilter/filter.txt`) which is used to match against messages and filter spam/advertising
 
 An example of the filter file is defined below, as this file is empty by default:
-```
+```properties
 # Any discord link with the following vanity URLs
 (discord)?\.?gg(\/.|\/).*(shop|spawnmason|melonmen|donfuer|pitfight|2b2tkits|spawnbuilders).*
 
