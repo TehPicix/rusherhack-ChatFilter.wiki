@@ -17,7 +17,7 @@ donfuer.com|2b2t.shop|2b.shop|magshop2b2t|omada.cafe|azura.lol|buymeacoffee.com|
 # Any message that contains only a single character
 ^<[A-Za-z0-9_]{3,16}>\s*>?\s*(.{1})$
 
-# Some bots just spam random
+# Some bots just spam random fun facts
 ^<[A-Za-z0-9_]{3,16}>\s*>?\s*fact\s\#[0-9]*
 
 # Hydra shop related spam
